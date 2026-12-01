@@ -41,7 +41,25 @@ export type EventsData = {
 // }
 
 const events: EventsData = {
-  upcoming: [{
+  upcoming: [
+    {
+      id: 44,
+      title: "Study Night",
+      date: "2026-12-14",
+      time: "4:30 PM - 7:00 PM",
+      location: "Lind L120",
+      image: "/images/events/posters/2026-study-night(fall).png",
+      description:
+        "ACM-W is hosting a Study Session!📓📓  Come study and enjoy FREE snacks and energy drinks. 📚 Dec 14 in Lind L120!",
+      rsvpLink: "https://docs.google.com/forms/d/e/1FAIpQLScHm1vFqiS_Qjy31Lvt7l7wCbVNUmL3wvHPu8tiLrQ1IXnQHg/viewform"
+    }
+  
+    
+  ],
+
+  past: {
+    "2026":[ 
+      {
       id: 43,
       title: "Pre-Registration Mingle",
       date: "2026-11-19",
@@ -51,13 +69,7 @@ const events: EventsData = {
       description:
         "Join ACM-W for our Pre-Registration mingle. Come meet UMN Computer Science professors, ask questions and enjoy some Jimmy Johns✨",
       rsvpLink: "https://docs.google.com/forms/d/e/1FAIpQLSdr7srSd6lKcysChfVAHBostRiq64UCd1EqgubZwf_EhIvKDw/viewform?usp=header"
-    }
-  
-    
-  ],
-
-  past: {
-    "2026":[ 
+    },
       {
       id: 42,
       title: "Halloween Cookie Decorating",
